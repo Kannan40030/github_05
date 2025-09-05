@@ -107,6 +107,7 @@ void initialise(void);  //cmd
 void main (void) 
 	{
             initialise();
+            LED_LH = 1;     /* for testing */
             LED_LH = 1;
             LED_RH = 1;
             RELAY_LH = 1;
