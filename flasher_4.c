@@ -101,13 +101,13 @@ static bit UL_Flag;
 //*********************************************************************
 void initialise(void);  //cmd
 //*********************************************************************
-//						Main Program // mode
+//						Main Program // mode  k,mk
 //*********************************************************************
 
 void main (void) 
 	{
             initialise();
-            LED_LH = 1;     /* for testing */
+            
             LED_LH = 1;
             LED_RH = 1;
             RELAY_LH = 1;
